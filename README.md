@@ -15,3 +15,7 @@ Create a public documentation-only repository (for example `rexport-docs`), comm
 - [Creator portfolio](https://lakeclimber.github.io/automation-lab/)
 
 The public Store listing and privacy policy verified on 24 December 2026 describe v1.6.66; review product claims after each release. Embedded screenshot is the public portfolio's explicitly synthetic test. No analytics, cookies, JavaScript, remote fonts or unrelated services are loaded by this page. External links navigate to their respective sites.
+
+## License
+
+Documentation and code in this repository are available under the [MIT License](LICENSE). This does not grant rights to the REXPORT Plus name, trademarks, logos, or branding, and the private extension source code is not included in this repository.
